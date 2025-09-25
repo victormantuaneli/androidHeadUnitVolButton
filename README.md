@@ -36,4 +36,5 @@ Esquema de ligação
 
 Para os resistores, considere usar qualquer valor. importante é que a central consiga identificar os botões simulados e eles não conflitem com os comandos do volante, caso você esteja usando em pararelo na sua instalação. Para alimentar o circuito, recomendo usar um cabo USB conectado a um dos chicotes da sua central, caso tenha disponível. Isso gerará uma tensão estável, independente da tensão da bateria variar, alimentará o circuito somente quando a central estiver em modo ON e não causará danos ao Raspberry, já que funcionará bem nos 5V.
    
-<img width="863" height="348" alt="image" src="https://github.com/user-attachments/assets/40b3161a-4ae2-46ea-b82c-ec4ffc23c43e" />
+<img width="842" height="300" alt="image" src="https://github.com/user-attachments/assets/f0bc0d3d-150f-46ac-bacc-67bb7a3923b2" />
+
