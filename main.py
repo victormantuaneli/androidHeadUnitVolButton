@@ -46,19 +46,16 @@ while True:
     # Envia o comando da fila se necessário
     if command_queue and utime.ticks_diff(now, last_command_time) > command_interval:
         cmd = command_queue.pop(0)
-        if vcc.value() == 1:
-            if cmd == "up":
-                print("Enviando Volume +")
-                press_button(volume_up)
-            elif cmd == "down":
-                print("Enviando Volume -")
-                press_button(volume_down)
-            elif cmd == "press":
-                print("Enviando Botão")
-                press_button(button_action)
-            last_command_time = now
-        else:
-            print("VCC ausente — comando descartado:", cmd)
+        if cmd == "up":
+            print("Enviando Volume +")
+            press_button(volume_up)
+        elif cmd == "down":
+            print("Enviando Volume -")
+            press_button(volume_down)
+        elif cmd == "press":
+            print("Enviando Botão")
+            press_button(button_action)
+        last_command_time = now
 
     # DETECÇÃO DE ROTAÇÃO (Full-step detection)
     current_state = (clk.value(), dt.value())
